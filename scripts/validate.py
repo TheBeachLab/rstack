@@ -16,7 +16,7 @@ def validate(root):
     expected |= set(upstream["optional_recipes"]) | {"rstack"}
     actual = {p.parent.name for p in (root / "skills").glob("*/SKILL.md")}
     assert actual == expected == set(entries), "Incomplete or unexpected skill inventory"
-    assert len(actual) == 64 and "interrogate" not in actual and "pstack" not in actual
+    assert len(actual) == 65 and "interrogate" not in actual and "pstack" not in actual
     fetched = [root / "plugin.json"]
     calls = 0
     for name in sorted(actual):

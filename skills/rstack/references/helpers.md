@@ -3,7 +3,7 @@
 The full upstream executable source, tests and fixtures remain available at the pinned public source. Rakazo imports text references, so scripts are fetched on demand instead of being silently skipped as part of a skill.
 
 - Repository: https://github.com/cursor/plugins
-- Commit: `c742dd61706fbacc1b95f1a20b7b988cf096ce6c`
+- Commit: `ee0b0d82edfc0b352f78943a4703b7866d0f98e6`
 - Required subtree: `pstack`
 
 In an isolated working directory with git available, clone the public repository using sparse checkout, fetch/check out the exact commit and compare `git rev-parse HEAD` with the pin before execution. Do not execute a moving branch, pipe a network response to a shell, or reuse a dirty checkout. A possible sequence, with a new chosen destination, is:
@@ -11,7 +11,7 @@ In an isolated working directory with git available, clone the public repository
 ```sh
 git clone --filter=blob:none --no-checkout https://github.com/cursor/plugins.git rstack-upstream
 git -C rstack-upstream sparse-checkout set pstack
-git -C rstack-upstream checkout --detach c742dd61706fbacc1b95f1a20b7b988cf096ce6c
+git -C rstack-upstream checkout --detach ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 git -C rstack-upstream rev-parse HEAD
 ```
 
@@ -19,7 +19,7 @@ Run only the helper needed for the user's task, after inspecting its source, dep
 
 | Workflow | Path below the verified checkout | Requirements |
 | --- | --- | --- |
-| Checked state diagrams | `pstack/skills/statechart/scripts/statechart` | TypeScript-capable Node/Bun/Deno; Java/TLC through the helper's mise bootstrap |
+| Checked state diagrams | `pstack/skills/statechart/scripts/statechart` | Node 22.18+ (or 23.6+), Bun 1.1.5+ or Deno 2+; Java/TLC through the helper's mise bootstrap for TLA+; Lean `v4.34.1` for Lean 4 proofs. On native Windows run `node --disable-warning=ExperimentalWarning pstack/skills/statechart/scripts/statechart.ts` |
 | Decision log | `pstack/skills/show-me-your-work/scripts/log.sh` | POSIX shell; escapes spreadsheet-formula cells |
 | Plan-shape validation | `scripts/check_plan.py` in the installed rstack release checkout | Python 3; see the plan example in rstack-mode |
 | Bounded PR observation | `pstack/skills/poteto-mode/scripts/watch-pr/watch-pr` | Bun, authenticated gh and dependencies from its package manifest |

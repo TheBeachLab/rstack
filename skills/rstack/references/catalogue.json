@@ -3,11 +3,7 @@
     {
       "name": "architect",
       "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
-      "files": [
-        "references/design-red-flags.md",
-        "references/rationale-template.md",
-        "references/runner-prompt.md"
-      ]
+      "files": []
     },
     {
       "name": "arena",
@@ -51,7 +47,7 @@
     },
     {
       "name": "create-verification-skill",
-      "description": "Generate a project-local verification skill that drives your app the way a user does \u2014 any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
       "files": [
         "references/feature-map-example/README.md",
         "references/feature-map-example/create-note.md",
@@ -66,10 +62,7 @@
     {
       "name": "how",
       "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation.",
-      "files": [
-        "references/explainer-prompt.md",
-        "references/explorer-prompt.md"
-      ]
+      "files": []
     },
     {
       "name": "in-your-own-words",
@@ -234,12 +227,12 @@
     {
       "name": "reflect",
       "description": "Review the current Rakazo conversation for durable lessons and propose or apply specifically authorized skill improvements.",
-      "files": [
-        "references/divergent-reviewer.md",
-        "references/judgment-reviewer.md",
-        "references/synthesizer.md",
-        "references/tooling-reviewer.md"
-      ]
+      "files": []
+    },
+    {
+      "name": "reframe",
+      "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+      "files": []
     },
     {
       "name": "reproduce-and-fix-issues",
@@ -293,7 +286,6 @@
         "playbooks/investigation.md",
         "playbooks/multi-phase-plan.md",
         "playbooks/opening-a-pr.md",
-        "playbooks/orchestrate.md",
         "playbooks/pause-safely.md",
         "playbooks/perf-issue.md",
         "playbooks/prototype.md",
@@ -305,7 +297,8 @@
         "playbooks/visual-parity.md",
         "playbooks/worktree-cleanup.md",
         "references/bugbot-triage.md",
-        "references/plan.example.json"
+        "references/plan.example.json",
+        "worker.md"
       ]
     },
     {
@@ -334,7 +327,7 @@
     },
     {
       "name": "statechart",
-      "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+      "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
       "files": [
         "references/render.md"
       ]
@@ -356,7 +349,7 @@
     },
     {
       "name": "technical-writing",
-      "description": "Layered technical-writing standard: Di\u00e1taxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+      "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
       "files": []
     },
     {
@@ -380,21 +373,8 @@
     },
     {
       "name": "why",
-      "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Discovers available MCPs and queries each evidence category (source control, issue tracker, long-form docs, real-time chat, infrastructure observability, error tracking, product analytics warehouse) in parallel, then returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
-      "files": [
-        "references/epistemics.md",
-        "references/investigator-prompt.md",
-        "references/source-playbook.md",
-        "references/sources/code-archaeology.md",
-        "references/sources/databricks.md",
-        "references/sources/datadog.md",
-        "references/sources/incident-postmortem.md",
-        "references/sources/linear.md",
-        "references/sources/notion.md",
-        "references/sources/sentry.md",
-        "references/sources/slack.md",
-        "references/synthesizer-prompt.md"
-      ]
+      "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+      "files": []
     }
   ],
   "renamed": {
@@ -405,7 +385,7 @@
     "setup-pstack": "setup-rstack",
     "interrogate": "rstack-interrogate"
   },
-  "upstream_skill_count": 58,
+  "upstream_skill_count": 59,
   "upstream_helper_roles": 2,
   "optional_benny_recipes": 3,
   "entrypoint": "rstack"

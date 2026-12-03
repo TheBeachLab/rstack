@@ -1,29 +1,29 @@
 {
   "repository": "https://github.com/cursor/plugins",
-  "commit": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+  "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
   "path": "pstack",
-  "version": "0.15.36",
+  "version": "0.15.50",
   "license": "MIT",
   "skills": {
     "architect": {
       "installed_name": "architect",
-      "sha256": "31f8e97a52bfa5432edd61f68ade2a8632ef0bacbc2d2a6802d7a0e6821944ac"
+      "sha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0"
     },
     "arena": {
       "installed_name": "arena",
-      "sha256": "d0adeca6c9b19d43d90ed8f0484f0ddd362f05006d628b8f4cc6c9b55fa4d2b3"
+      "sha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053"
     },
     "automate-me": {
       "installed_name": "automate-me",
-      "sha256": "30b35f3628c4fd8c11af0ada06d14cdc3b28901810caca2480f627d4d21acfbe"
+      "sha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c"
     },
     "benchmark-checklist": {
       "installed_name": "benchmark-checklist",
-      "sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0"
+      "sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6"
     },
     "blast-radius": {
       "installed_name": "blast-radius",
-      "sha256": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436"
+      "sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f"
     },
     "bro": {
       "installed_name": "bro",
@@ -43,11 +43,11 @@
     },
     "figure-it-out": {
       "installed_name": "figure-it-out",
-      "sha256": "bdb23cdbd82a1e6af094b495691c832a6f7f3ab9706ba9edbeb664ef51a726e1"
+      "sha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699"
     },
     "how": {
       "installed_name": "how",
-      "sha256": "08a00079bb15b4258874ac3ff62d4ca7e94350ffedb521d0fd296dc9dd21904e"
+      "sha256": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680"
     },
     "in-your-own-words": {
       "installed_name": "in-your-own-words",
@@ -79,27 +79,27 @@
     },
     "no-comments": {
       "installed_name": "no-comments",
-      "sha256": "078ecfe224eafbb017f6476870612838bf6dbe38c0b697e12f0c887d0313f17e"
+      "sha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54"
     },
     "poteto-help": {
       "installed_name": "rstack-help",
-      "sha256": "768368881379d688c4e3bbdae55dd2d7874fde98a258324d3527de1bf09f9bd1"
+      "sha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b"
     },
     "poteto-mode": {
       "installed_name": "rstack-mode",
-      "sha256": "ee1848c973a112026f09ba12ea7a13c1654006e7bf170d1c34bf5d5816bc439b"
+      "sha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81"
     },
     "principle-attack-the-premise": {
       "installed_name": "principle-attack-the-premise",
-      "sha256": "6a932884daad4aa189e9b5d1665226bbc75621d4d2a398fd4003bebd382f4599"
+      "sha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480"
     },
     "principle-boundary-discipline": {
       "installed_name": "principle-boundary-discipline",
-      "sha256": "62ac2862c2caa22dd14531f51c9c6bb445ceb198ca98a687e25b4d47c1f10a28"
+      "sha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48"
     },
     "principle-build-the-lever": {
       "installed_name": "principle-build-the-lever",
-      "sha256": "3434b0ad0c640c6f1d7960be7a8986c3bcdc14e26060360dec29903df60074ff"
+      "sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac"
     },
     "principle-encode-lessons-in-structure": {
       "installed_name": "principle-encode-lessons-in-structure",
@@ -115,15 +115,15 @@
     },
     "principle-explain-the-number": {
       "installed_name": "principle-explain-the-number",
-      "sha256": "3c84fbf9a7d9842abcfcd134010782b32092ac3d3fb4aaf9ed5732dca83aa58c"
+      "sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e"
     },
     "principle-fix-root-causes": {
       "installed_name": "principle-fix-root-causes",
-      "sha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052"
+      "sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb"
     },
     "principle-foundational-thinking": {
       "installed_name": "principle-foundational-thinking",
-      "sha256": "864b827e8199d946ce58beca0f89c4ed4099ed6e426fb698a3aaa45de2a9eea2"
+      "sha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820"
     },
     "principle-guard-the-context-window": {
       "installed_name": "principle-guard-the-context-window",
@@ -135,7 +135,7 @@
     },
     "principle-make-operations-idempotent": {
       "installed_name": "principle-make-operations-idempotent",
-      "sha256": "7aa9327cf1f1aa057e95d47a0a78bd88a8f9d556b608866fee939d455a53a019"
+      "sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5"
     },
     "principle-migrate-callers-then-delete-legacy-apis": {
       "installed_name": "principle-migrate-callers-then-delete-legacy-apis",
@@ -143,11 +143,11 @@
     },
     "principle-minimize-reader-load": {
       "installed_name": "principle-minimize-reader-load",
-      "sha256": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca"
+      "sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937"
     },
     "principle-model-the-domain": {
       "installed_name": "principle-model-the-domain",
-      "sha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f"
+      "sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8"
     },
     "principle-never-block-on-the-human": {
       "installed_name": "principle-never-block-on-the-human",
@@ -159,7 +159,7 @@
     },
     "principle-prove-it-works": {
       "installed_name": "principle-prove-it-works",
-      "sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2"
+      "sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25"
     },
     "principle-redesign-from-first-principles": {
       "installed_name": "principle-redesign-from-first-principles",
@@ -167,11 +167,11 @@
     },
     "principle-separate-before-serializing-shared-state": {
       "installed_name": "principle-separate-before-serializing-shared-state",
-      "sha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb"
+      "sha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a"
     },
     "principle-sequence-verifiable-units": {
       "installed_name": "principle-sequence-verifiable-units",
-      "sha256": "2ccbbacc56ace5afdfb8670cef19d7bd009fb2a0033b9a741cbdf2b6baf72187"
+      "sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1"
     },
     "principle-subtract-before-you-add": {
       "installed_name": "principle-subtract-before-you-add",
@@ -179,39 +179,43 @@
     },
     "principle-test-behavior-not-implementation": {
       "installed_name": "principle-test-behavior-not-implementation",
-      "sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6"
+      "sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d"
     },
     "principle-type-system-discipline": {
       "installed_name": "principle-type-system-discipline",
-      "sha256": "5cdaf79785e3c12b2592b9469ee8c272143eb86ab7a18d8382197cea5fd30106"
+      "sha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461"
     },
     "recall": {
       "installed_name": "recall",
-      "sha256": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89"
+      "sha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258"
     },
     "reflect": {
       "installed_name": "reflect",
-      "sha256": "9648df23cabaae99b78ed59cd93b6f35ebbf02105d228e3d0b5c3a3b3419d753"
+      "sha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e"
+    },
+    "reframe": {
+      "installed_name": "reframe",
+      "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3"
     },
     "setup-pstack": {
       "installed_name": "setup-rstack",
-      "sha256": "df8ad3638a4dca31fb4b43d58056f0299f23ad0530614166d55ef989062b41ec"
+      "sha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea"
     },
     "sharpen": {
       "installed_name": "sharpen",
-      "sha256": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2"
+      "sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031"
     },
     "show-me-your-work": {
       "installed_name": "show-me-your-work",
-      "sha256": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1"
+      "sha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde"
     },
     "statechart": {
       "installed_name": "statechart",
-      "sha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d"
+      "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47"
     },
     "swarm": {
       "installed_name": "swarm",
-      "sha256": "fea6bfbbf21e067a4e2d2ebab034bc3af508118e9df1abc9d2ba040d58a6df3a"
+      "sha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1"
     },
     "tdd": {
       "installed_name": "tdd",
@@ -219,11 +223,11 @@
     },
     "teach": {
       "installed_name": "teach",
-      "sha256": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4"
+      "sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d"
     },
     "technical-writing": {
       "installed_name": "technical-writing",
-      "sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43"
+      "sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14"
     },
     "typescript-best-practices": {
       "installed_name": "typescript-best-practices",
@@ -231,11 +235,11 @@
     },
     "unslop": {
       "installed_name": "unslop",
-      "sha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f"
+      "sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0"
     },
     "why": {
       "installed_name": "why",
-      "sha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed"
+      "sha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd"
     }
   },
   "helper_roles": {

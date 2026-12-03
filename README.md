@@ -1,8 +1,8 @@
 # rstack
 
-The full [pstack](https://github.com/cursor/plugins/tree/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack) engineering workflow package, adapted for Rakazo.
+The full [pstack](https://github.com/cursor/plugins/tree/ee0b0d82edfc0b352f78943a4703b7866d0f98e6/pstack) engineering workflow package, adapted for Rakazo.
 
-**64 skills:** all 58 upstream skills, both helper roles, three optional Benny automation recipes, and the `rstack` entry point. Includes coding, debugging, architecture, adversarial review, performance measurement, formal verification, technical writing and handoffs.
+**65 skills:** all 59 upstream skills, both helper roles, three optional Benny automation recipes, and the `rstack` entry point. Includes coding, debugging, architecture, adversarial review, performance measurement, formal verification, technical writing and handoffs.
 
 ## Install in Rakazo
 
@@ -50,6 +50,10 @@ python3 -m unittest discover -s tests
 
 The validator checks complete coverage, names, companion references, importer size/type limits and known incompatible editor instructions. The package is also checked with Rakazo's native plugin parser and skill loader before release. These are compatibility checks, not a claim that all workflows have been exercised against every provider, application or connector.
 
+## Release 1.1.0
+
+Ports pstack 0.15.37 to 0.15.50: the new `reframe` skill, statechart Lean 4 proofs and native Windows/TLC line-end fixes, one-file `why`, `how`, `architect` and `reflect`, shorter principle and writing skills, shared helper rules in `rstack-mode` (`worker.md`), and per-role model routing in `setup-rstack` mapped to the provider/model pairs a Rakazo bot actually has, capped at `xhigh`.
+
 ## Attribution
 
-Adapted from **pstack 0.15.36 by Lauren Tan**, pinned to [`c742dd6`](https://github.com/cursor/plugins/tree/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack). MIT licensed; the original copyright and licence are preserved. Adaptation by TheBeachLab. This is an independent project, not an official Cursor or Rakazo release.
+Adapted from **pstack 0.15.50 by Lauren Tan**, pinned to [`ee0b0d8`](https://github.com/cursor/plugins/tree/ee0b0d82edfc0b352f78943a4703b7866d0f98e6/pstack). MIT licensed; the original copyright and licence are preserved. Adaptation by TheBeachLab. This is an independent project, not an official Cursor or Rakazo release.
